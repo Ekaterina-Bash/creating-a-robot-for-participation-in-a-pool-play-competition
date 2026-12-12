@@ -54,8 +54,8 @@ This is a description of robot creating. The robot is supposed to play pool and 
 
 <p align="center">
   <img width="579" height="301"  src="https://github.com/user-attachments/assets/8425952b-76e5-4347-8119-69fa0608683d" / alt="3D-модель элемента толкателя">
+  <img width="310" height="300" alt="image" src="https://github.com/user-attachments/assets/4bff9ed4-50af-4459-922c-028a5495ceba" / alt="Насадки к сервоприводу SG90">
 
-  <img src="images/02-servo-horns.png" width="45%" alt="Насадки к сервоприводу SG90">
 </p>
 <p align="center"><em>Рис. 1–2. 3D-модель элемента толкателя и насадки к сервоприводу SG90</em></p>
 
