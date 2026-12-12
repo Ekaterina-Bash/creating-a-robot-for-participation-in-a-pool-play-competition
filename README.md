@@ -98,4 +98,9 @@ This is a description of robot creating. The robot is supposed to play pool and 
 
 ## :100: Сборка
 
+<img width="297" height="397" alt="image" src="https://github.com/user-attachments/assets/575cbe1e-c87e-402e-b8cc-0ccac399e98e" />
+<p align="center"><em>Рис. 4. Сборка робота</em></p>
+
 ## :page_with_curl: Итоги
+<img width="704" height="395" alt="image" src="https://github.com/user-attachments/assets/7d487163-ed53-4f1b-940b-4a4bf80f0c59" />
+<p align="center"><em>Рис. 5. Робот во время соревнований на игровом поле</em></p>
