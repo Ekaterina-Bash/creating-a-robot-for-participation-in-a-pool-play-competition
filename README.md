@@ -71,7 +71,8 @@ This is a description of robot creating. The robot is supposed to play pool and 
 Сочетание двух технологий дало объёмные корпусные элементы и плоские детали без изменения штатной конструкции платформы.
 
 <p align="center">
-  <img width="60%" height="340" alt="image" src="https://github.com/user-attachments/assets/73e9332c-62a9-4f93-b679-ee153e517481" alt="Лазерная резка деталей из акрила">
+  <img width="256" height="340" alt="image" src="https://github.com/user-attachments/assets/8b652ebe-2d80-43ec-9cbd-5ae594c023ec" / alt="Лазерная резка деталей из акрила">
+
 </p>
 <p align="center"><em>Рис. 3. Лазерная резка деталей из акрила</em></p>
 
