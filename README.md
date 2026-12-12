@@ -53,7 +53,8 @@ This is a description of robot creating. The robot is supposed to play pool and 
 **Реализация.** Деталь спроектирована в Rhino 8 и напечатана на 3D-принтере; отверстия — под насадку сервопривода SG90, изогнутая форма отражает шарик. Стартовое положение — в глубине корпуса, что позволяет разворачиваться на больший угол и бить сильнее. Высота рассчитана так, чтобы удар приходился в середину шара.
 
 <p align="center">
-  <img src="images/01-pusher-3d.png" width="45%" alt="3D-модель элемента толкателя">
+  <img width="579" height="301"  src="https://github.com/user-attachments/assets/8425952b-76e5-4347-8119-69fa0608683d" / alt="3D-модель элемента толкателя">
+
   <img src="images/02-servo-horns.png" width="45%" alt="Насадки к сервоприводу SG90">
 </p>
 <p align="center"><em>Рис. 1–2. 3D-модель элемента толкателя и насадки к сервоприводу SG90</em></p>
